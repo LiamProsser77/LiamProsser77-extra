@@ -36,7 +36,7 @@
 
 
 ## OS stack
-<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/OpenSUSE_Logo.svg" width="48" alt="openSUSE" /> <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Puppy_logo.svg" width="48" alt="Puppy Linux" />
+<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/OpenSUSE_Logo.svg" width="48" alt="openSUSE" /> <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/mageia.svg" width="48" alt="Mageia Linux" />
 
 ## GronnFalk
 <p><a href="https://github.com/LiamProsser77/gronnfalk">GronnFalk</a> is an open source private metasearch engine that is easy to host and deploy, it has no dumb AI overviews, no unnecessary tracking, and no annoying ads that get in your way, this is YOUR results.</p>
