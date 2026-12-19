@@ -49,6 +49,8 @@
   />
 </div>
 
+I use openSUSE on my Windows 7 Home Premium computer that is a HP Pavilion (Tumbleweed LXQt). I use Slackware on my Linux Thinkpad.
+
 ## GronnFalk
 <p><a href="https://github.com/LiamProsser77/gronnfalk">GronnFalk</a> is an open source private metasearch engine that is easy to host and deploy, it has no dumb AI overviews, no unnecessary tracking, and no annoying ads that get in your way, this is YOUR results.</p>
 
