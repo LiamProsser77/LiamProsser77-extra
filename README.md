@@ -43,7 +43,7 @@
     alt="openSUSE"
   />
 <img
-  src="https://upload.wikimedia.org/wikipedia/commons/8/8a/CRUX.svg"
+  src="crux.png"
   width="48"
   alt="CRUX Linux"
 >
