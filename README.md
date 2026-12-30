@@ -49,7 +49,9 @@
 >
 </div>
 
-I use openSUSE on my Windows 7 Home Premium computer that is a HP Pavilion (Tumbleweed LXQt). I use Slackware on my Linux Thinkpad.
+I use openSUSE on my Windows 7 Home Premium computer from 2009 that is a HP Pavilion (Tumbleweed LXQt).
+
+I also use CRUX Linux on my T14 Gen 1 Linux Thinkpad from 2020 running CRUX with Openbox and IceWM
 
 ## GronnFalk
 <p><a href="https://github.com/LiamProsser77/gronnfalk">GronnFalk</a> is an open source private metasearch engine that is easy to host and deploy, it has no dumb AI overviews, no unnecessary tracking, and no annoying ads that get in your way, this is YOUR results.</p>
