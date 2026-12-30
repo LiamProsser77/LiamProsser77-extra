@@ -42,11 +42,11 @@
     width="48"
     alt="openSUSE"
   />
-  <img
-    src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Slackware_logo.svg"
-    width="48"
-    alt="Slackware Linux"
-  />
+<img
+  src="https://upload.wikimedia.org/wikipedia/commons/8/8a/CRUX.svg"
+  width="48"
+  alt="CRUX Linux"
+>
 </div>
 
 I use openSUSE on my Windows 7 Home Premium computer that is a HP Pavilion (Tumbleweed LXQt). I use Slackware on my Linux Thinkpad.
