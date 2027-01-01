@@ -50,6 +50,8 @@
 </div>
 
 I use openSUSE on my Windows 7 Home Premium computer from 2009 that is a HP Pavilion (Tumbleweed LXQt).
+<img width="400" height="250" alt="ac2ef073-6767-435a-840f-fcddcf871ba9" src="https://github.com/user-attachments/assets/8adc7145-05f4-4d1a-bb14-a8f73060741f" />
+
 
 I also use CRUX Linux on my T14 Gen 1 Linux Thinkpad from 2020 running CRUX with Openbox and IceWM
 
